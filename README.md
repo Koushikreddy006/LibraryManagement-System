@@ -1,26 +1,34 @@
 # Library Management System
 
-A Java-based Library Management System demonstrating Object-Oriented Programming and Java Collections.
+A Java-based Library Management System designed to simplify and manage library operations using Object-Oriented Programming concepts.
 
 ## Features
-
-- Book management
+- Add, update, delete and search books
 - Member registration and management
 - Book issuing and returning
-- Overdue tracking and fine calculation
+- Overdue book tracking
+- Fine calculation
 - Custom exception handling
 
-## Technologies
-
+## Technologies Used
 - Java
-- OOP
-- ArrayList and Collections
-- Stream API
+- Object-Oriented Programming (OOP)
+- Java Collections Framework
+- ArrayList and Map
+- Stream API and Lambda Expressions
 - Exception Handling
 - Java LocalDate API
 
-## My Contribution
+## Key Concepts
+- Classes and Objects
+- Encapsulation and Inheritance
+- Custom Exceptions
+- Collections Framework
+- Java 8 Features
+- Date and Time API
 
-Worked on understanding, implementing, and exploring the Java concepts and functionality used in the project.
-
-##
+## How to Run
+1. Clone the repository.
+2. Open the project in Eclipse.
+3. Compile the Java source files.
+4. Run the Main class.
